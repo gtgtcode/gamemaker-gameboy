@@ -34,7 +34,10 @@
     "IDEVersion": "2023.11.1.129",
   },
   "resources": [
+    {"id":{"name":"SCR_Registers","path":"scripts/SCR_Registers/SCR_Registers.yy",},},
+    {"id":{"name":"SCR_InitCPU","path":"scripts/SCR_InitCPU/SCR_InitCPU.yy",},},
     {"id":{"name":"Font_GUI","path":"fonts/Font_GUI/Font_GUI.yy",},},
+    {"id":{"name":"SCR_Flags","path":"scripts/SCR_Flags/SCR_Flags.yy",},},
     {"id":{"name":"OBJ_Processes","path":"objects/OBJ_Processes/OBJ_Processes.yy",},},
     {"id":{"name":"OBJ_HUD","path":"objects/OBJ_HUD/OBJ_HUD.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},

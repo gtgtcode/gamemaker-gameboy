@@ -17,6 +17,8 @@
     {"name":"Timelines","order":8,"path":"folders/Timelines.yy",},
   ],
   "ResourceOrderSettings": [
+    {"name":"SCR_Registers","order":2,"path":"scripts/SCR_Registers/SCR_Registers.yy",},
+    {"name":"SCR_Flags","order":1,"path":"scripts/SCR_Flags/SCR_Flags.yy",},
     {"name":"OBJ_Processes","order":1,"path":"objects/OBJ_Processes/OBJ_Processes.yy",},
   ],
 }
