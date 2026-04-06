@@ -1,4 +1,5 @@
 //For GUI navigation. Selected option.
+selection_timer = 0;
 global.game_selected = 0;
 
 //CPU Initialization Check. Returns false by default.
